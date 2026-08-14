@@ -1,0 +1,20 @@
+{
+    "admin": {
+        "name": "مدير النظام",
+        "password": "admin123",
+        "expiry_date": "2030-12-31",
+        "role": "admin"
+    },
+    "garage1": {
+        "name": "مركز الصيانة السريعة",
+        "password": "123",
+        "expiry_date": "2026-09-01",
+        "role": "user"
+    },
+    "ayad": {
+        "name": "ورشة اياد",
+        "password": "ayad123",
+        "expiry_date": "2026-09-13",
+        "role": "user"
+    }
+}
